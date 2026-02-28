@@ -24,6 +24,8 @@ run
 ---
 python zipzopzoop.py
 
+dry-run option: check the "dry-run (log only no write)" checkbox before clicking a flatten button to simulate the entire process without modifying any zip files. Log lines will show [DRY-RUN] to indicate the mode.
+
 Simply 
 ---------------------------
 1. look for zip files in every dropped folder
